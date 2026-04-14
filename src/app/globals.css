@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&display=swap");
 
 :root {
   --background: #0b1020;
@@ -29,7 +28,7 @@ body {
 }
 
 .brand-logo {
-  font-family: "Sora", Inter, system-ui, sans-serif;
+  font-family: var(--font-sora), Inter, system-ui, sans-serif;
   letter-spacing: 0.2px;
 }
 

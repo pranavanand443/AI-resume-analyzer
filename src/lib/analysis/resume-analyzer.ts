@@ -1,6 +1,6 @@
 import { DEFAULT_ANALYZER_CONFIG } from "@/lib/analysis/config";
 import { buildAIProvider } from "@/lib/providers/factory";
-import { ParsedJobDescription, ParsedResume, AnalysisResult, RewrittenBullet } from "@/types/analysis";
+import { ParsedJobDescription, ParsedResume, AnalysisResult, RewrittenBullet, ImprovementSuggestion } from "@/types/analysis";
 import { clamp, extractKeywords, keywordFrequency, toPercentage } from "@/lib/utils/text";
 
 const ACTION_VERBS = ["led", "built", "optimized", "designed", "launched", "improved", "scaled", "delivered", "reduced", "increased"];
@@ -103,7 +103,7 @@ export const analyzeResumeAgainstJD = async (resume: ParsedResume, jd: ParsedJob
     senior: "Demonstrate strategic influence, org-level impact, and mentoring results."
   }[jd.seniority];
 
-  const suggestions = [
+  const suggestions: ImprovementSuggestion[] = [
     ...missingKeywords.slice(0, 10).map((keyword) => ({
       section: "skills" as const,
       issue: `Missing important keyword: ${keyword}`,

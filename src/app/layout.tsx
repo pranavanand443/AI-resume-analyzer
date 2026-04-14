@@ -1,8 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BrainCircuit } from "lucide-react";
+import { Sora } from "next/font/google";
 import "./globals.css";
 import { ThemeToggle } from "@/components/theme-toggle";
+
+const sora = Sora({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-sora"
+});
 
 export const metadata: Metadata = {
   title: "ResumeIQ",
@@ -12,7 +19,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-theme="dark">
-      <body>
+      <body className={sora.variable}>
         <div className="border-b border-slate-700/60 bg-slate-950/40 backdrop-blur">
           <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10">
             <Link href="/" className="brand-logo inline-flex items-center gap-2 text-lg font-semibold text-blue-200">
