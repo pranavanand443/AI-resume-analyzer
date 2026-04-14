@@ -1,0 +1,15 @@
+Data Scientist, Machine Learning
+
+Responsibilities:
+- Build and deploy ML models for ranking, recommendation, or forecasting use cases.
+- Design experiments and evaluate model performance using statistical rigor.
+- Collaborate with product and engineering to productionize data science solutions.
+
+Required Qualifications:
+- 3+ years of data science experience.
+- Strong Python, SQL, and machine learning fundamentals.
+- Hands-on experience with model evaluation, feature engineering, and experimentation.
+
+Preferred Qualifications:
+- Experience with MLOps pipelines and monitoring model drift.
+- Familiarity with cloud data platforms and large-scale datasets.

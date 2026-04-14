@@ -1,0 +1,15 @@
+Frontend Engineer, React
+
+Responsibilities:
+- Build high-quality web interfaces using React, TypeScript, and modern frontend tooling.
+- Collaborate with product and design to deliver accessible, performant user experiences.
+- Improve frontend architecture, testing coverage, and developer velocity.
+
+Required Qualifications:
+- 3+ years frontend engineering experience.
+- Strong React, TypeScript, HTML/CSS, and state management fundamentals.
+- Experience with unit/integration testing and performance optimization.
+
+Preferred Qualifications:
+- Familiarity with Next.js, design systems, and analytics instrumentation.
+- Experience mentoring engineers and driving frontend standards.

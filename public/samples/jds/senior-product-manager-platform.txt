@@ -1,0 +1,15 @@
+Senior Product Manager, Platform
+
+Responsibilities:
+- Define platform strategy and roadmap across APIs, developer tools, and internal systems.
+- Partner with engineering, design, and GTM teams to launch scalable platform capabilities.
+- Prioritize platform investments using customer feedback, usage analytics, and business goals.
+
+Required Qualifications:
+- 6+ years product management experience with at least 2 years in platform or infrastructure products.
+- Strong technical fluency with APIs, system constraints, and software delivery lifecycle.
+- Excellent stakeholder management and roadmap communication skills.
+
+Preferred Qualifications:
+- Experience with developer experience (DX) metrics and self-serve adoption.
+- Background in enterprise SaaS platform products.

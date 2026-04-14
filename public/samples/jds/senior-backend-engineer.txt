@@ -1,0 +1,15 @@
+Senior Backend Engineer
+
+Responsibilities:
+- Design and build highly scalable backend services and APIs.
+- Improve system reliability, observability, and incident response.
+- Partner with product and data teams to ship customer-facing features.
+
+Required Qualifications:
+- 5+ years backend engineering experience.
+- Strong TypeScript or Node.js experience.
+- System design, distributed systems, cloud infrastructure (AWS/GCP/Azure).
+
+Preferred Qualifications:
+- Mentoring experience.
+- Strong communication and product sense.

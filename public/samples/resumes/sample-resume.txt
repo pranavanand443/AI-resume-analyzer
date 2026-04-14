@@ -1,0 +1,16 @@
+SUMMARY
+Results-driven software engineer with 4 years of backend and platform experience.
+
+SKILLS
+Node.js, TypeScript, Python, AWS, Docker, PostgreSQL
+
+EXPERIENCE
+- Led migration to event-driven architecture, reducing incident count by 40%.
+- Built internal analytics API used by 6 teams, improving decision turnaround by 2x.
+- Worked on platform reliability and debugging.
+
+PROJECTS
+- Real-time alerting service with SLA dashboard and automated escalation.
+
+EDUCATION
+B.Tech in Information Technology

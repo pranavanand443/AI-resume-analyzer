@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&display=swap");
+
+:root {
+  --background: #0b1020;
+  --background-soft: #273561;
+  --card: #121a31;
+  --foreground: #e8edf9;
+  --muted: #9fb0d3;
+  --accent: #64b5ff;
+  --danger: #ff6b6b;
+}
+
+[data-theme="light"] {
+  --background: #f4f7ff;
+  --background-soft: #dfe9ff;
+  --card: #ffffff;
+  --foreground: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --danger: #dc2626;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(1200px at 10% -10%, var(--background-soft) 0%, var(--background) 55%);
+  color: var(--foreground);
+}
+
+.brand-logo {
+  font-family: "Sora", Inter, system-ui, sans-serif;
+  letter-spacing: 0.2px;
+}
+
+.card {
+  background: color-mix(in oklab, var(--card) 92%, white 8%);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.glass {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.45), rgba(30, 64, 175, 0.25));
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  backdrop-filter: blur(10px);
+}
+
+.three-d-card {
+  transform-style: preserve-3d;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.three-d-card:hover {
+  transform: perspective(1200px) rotateX(4deg) rotateY(-4deg) translateY(-4px);
+  box-shadow: 0 20px 45px rgba(2, 132, 199, 0.25);
+}
+
+[data-theme="light"] .card {
+  border-color: rgba(51, 65, 85, 0.16);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+}
+
+[data-theme="light"] .glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(191, 219, 254, 0.5));
+  border-color: rgba(148, 163, 184, 0.45);
+}
+
+[data-theme="light"] .text-slate-100,
+[data-theme="light"] .text-slate-200 {
+  color: #0f172a !important;
+}
+
+[data-theme="light"] .text-slate-300,
+[data-theme="light"] .text-slate-400 {
+  color: #334155 !important;
+}
+
+[data-theme="light"] .text-slate-500,
+[data-theme="light"] .text-slate-600,
+[data-theme="light"] .text-slate-700 {
+  color: #475569 !important;
+}
+
+[data-theme="light"] .text-blue-100,
+[data-theme="light"] .text-blue-200,
+[data-theme="light"] .text-blue-300 {
+  color: #1d4ed8 !important;
+}
+
+[data-theme="light"] .text-red-200,
+[data-theme="light"] .text-red-300 {
+  color: #b91c1c !important;
+}
+
+[data-theme="light"] .text-emerald-200,
+[data-theme="light"] .text-emerald-300 {
+  color: #047857 !important;
+}
+
+[data-theme="light"] .text-amber-200,
+[data-theme="light"] .text-amber-300 {
+  color: #a16207 !important;
+}
+
+[data-theme="light"] .bg-slate-950\/40,
+[data-theme="light"] .bg-slate-950\/30,
+[data-theme="light"] .bg-slate-900\/60,
+[data-theme="light"] .bg-slate-900\/50,
+[data-theme="light"] .bg-slate-900\/40,
+[data-theme="light"] .bg-slate-900 {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+}
+
+[data-theme="light"] .border-slate-700,
+[data-theme="light"] .border-slate-600,
+[data-theme="light"] .border-slate-500 {
+  border-color: rgba(51, 65, 85, 0.25) !important;
+}
+
+[data-theme="light"] select {
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+}

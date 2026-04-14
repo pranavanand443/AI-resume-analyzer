@@ -1,0 +1,4 @@
+{"$$indexCreated":{"fieldName":"userEmail","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"createdAt","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"userEmail"}}
+{"$$indexCreated":{"fieldName":"createdAt"}}
